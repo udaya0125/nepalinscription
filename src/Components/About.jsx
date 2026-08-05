@@ -486,13 +486,13 @@ const About = () => {
 
       {/* Hero - Mobile */}
       <div
-        className="my-12 md:hidden h-auto py-24 flex justify-center items-center"
+        className="my-12 md:hidden h-auto  flex justify-center items-center"
         style={{
-          backgroundImage: "url('images/bg3.png')",
+          // backgroundImage: "url('images/bg3.png')",
           backgroundPosition: "top",
           backgroundSize: "cover",
         }}>
-        <div className="max-w-3xl mx-auto px-4 text-center space-y-6 py-12">
+        <div className="max-w-3xl mx-auto px-4 text-center space-y-6 py-10">
           <h2 className="text-4xl font-semibold sm:text-5xl">
             Inscriptions of Nepal
           </h2>

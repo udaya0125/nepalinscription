@@ -1860,7 +1860,7 @@ const Palaeographical = () => {
           both scholars and the wider public to explore, compare, and analyse
           inscriptions from the region. By examining dated and undated materials
           side by side, readers can better identify stylistic characteristics
-          and historical patterns. Beyond textual analysis, the study also sheds
+          and historical patterns. Alongside textual analysis, the study also sheds
           light on craftsmanship, production techniques, usage contexts, and
           intellectual traditions, with particular attention to the evolution of
           scripts and visual paratextual elements.
