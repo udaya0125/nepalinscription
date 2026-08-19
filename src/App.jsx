@@ -84,8 +84,8 @@ function App() {
 
             {/* <Route path="/publication" element={<Publication/>} /> */}
             <Route path="/inscriptions" element={<Inscriptions />} />
-            {/* <Route path="/insn00001/details" element={<INSN00001 />} />
-            <Route path="/insn00002/details" element={<INSN00002 />} />
+            <Route path="/insn00001/detailss" element={<INSN00001 />} />
+            {/* <Route path="/insn00002/details" element={<INSN00002 />} />
             <Route path="/insn00003/details" element={<INSN00003 />} /> */}
 
             <Route path="/:slug/details" element={<InscriptionsDetails />} />
