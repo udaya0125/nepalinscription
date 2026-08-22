@@ -252,7 +252,6 @@
 
 // export default Inscriptions;
 
-
 // import React, { useEffect, useState } from "react";
 // import { Link } from "react-router-dom";
 // import axios from "axios";
@@ -448,7 +447,6 @@
 
 // export default Inscriptions;
 
-
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
@@ -488,7 +486,7 @@ const Inscriptions = () => {
         else if (Array.isArray(data)) fetchedData = data;
 
         const published = fetchedData.filter(
-          (item) => item.status === "published"
+          (item) => item.status === "published",
         );
 
         setInscriptions(published);
@@ -523,7 +521,7 @@ const Inscriptions = () => {
   const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
   const paginatedItems = filtered.slice(
     (currentPage - 1) * ITEMS_PER_PAGE,
-    currentPage * ITEMS_PER_PAGE
+    currentPage * ITEMS_PER_PAGE,
   );
 
   const goToPage = (page) => {
@@ -694,14 +692,15 @@ const Inscriptions = () => {
                 <button
                   onClick={() => goToPage(currentPage - 1)}
                   disabled={currentPage === 1}
-                  className="px-3 py-2 border rounded disabled:opacity-40 disabled:cursor-not-allowed hover:bg-gray-100 transition"
-                >
+                  className="px-3 py-2 border rounded disabled:opacity-40 disabled:cursor-not-allowed hover:bg-gray-100 transition">
                   Prev
                 </button>
 
                 {getPageNumbers().map((page, idx) =>
                   page === "..." ? (
-                    <span key={`ellipsis-${idx}`} className="px-2 text-gray-500">
+                    <span
+                      key={`ellipsis-${idx}`}
+                      className="px-2 text-gray-500">
                       ...
                     </span>
                   ) : (
@@ -712,18 +711,16 @@ const Inscriptions = () => {
                         currentPage === page
                           ? "bg-blue-700 text-white border-blue-700"
                           : "hover:bg-gray-100"
-                      }`}
-                    >
+                      }`}>
                       {page}
                     </button>
-                  )
+                  ),
                 )}
 
                 <button
                   onClick={() => goToPage(currentPage + 1)}
                   disabled={currentPage === totalPages}
-                  className="px-3 py-2 border rounded disabled:opacity-40 disabled:cursor-not-allowed hover:bg-gray-100 transition"
-                >
+                  className="px-3 py-2 border rounded disabled:opacity-40 disabled:cursor-not-allowed hover:bg-gray-100 transition">
                   Next
                 </button>
               </div>
