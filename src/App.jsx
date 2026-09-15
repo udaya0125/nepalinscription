@@ -65,7 +65,8 @@ function App() {
             {/* <Route path="/gallery" element={<Gallery/>} /> */}
             <Route path="/blogs" element={<ComingSoon pageName="Blogs" />} />
             <Route path="/events" element={<ComingSoon pageName="Events" />} />
-            <Route path="/palaeographical" element={<Palaeographical/>} />
+            {/* <Route path="/palaeographical" element={<Palaeographical/>} /> */}
+            <Route path="/palaeographical/:categorySlug?/:subCategorySlug?/:childCategorySlug?" element={<Palaeographical/>} />
             <Route
               path="/publication"
               element={<ComingSoon pageName="Publication" />}
